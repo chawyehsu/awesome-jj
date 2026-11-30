@@ -141,6 +141,7 @@
 - https://github.com/eersnington/jj-navi - Workspace navigation and management for Jujutsu
 - https://github.com/mrjones2014/jj-gh - jj tools for working with GitHub PRs from your terminal
 - https://github.com/glennib/stakk - A tool that bridges Jujutsu bookmarks to GitHub stacked pull requests
+- https://github.com/endoze/jjwt - Workspace manager for Jujutsu with managed workspace directories, hooks, and copy-on-write copying of ignored files
 
 ### Misc Tools
 
